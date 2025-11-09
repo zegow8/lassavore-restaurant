@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lassavore Restaurant - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header dengan navigasi -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-utensils"></i> Lassavore Restaurant</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="menu.html" class="active"><i class="fas fa-book-open"></i> Menu</a></li>
+                <li><a href="https://www.instagram.com/eddlyaa__" target="_blank" class="order-btn"><i class="fas fa-shopping-cart"></i> Pesan Sekarang</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Konten utama -->
+    <main class="container">
+        <section class="menu-header">
+            <h2>Menu Lassavore Restaurant</h2>
+            <p>Silakan tentukan sajian dan minuman pilihan Anda, untuk menikmati setiap momen bersantap.</p>
+        </section>
+
+        <!-- Makanan -->
+        <section class="menu-category">
+            <h3 class="category-title">Makanan</h3>
+            <div class="menu-items">
+                <!-- Item Makanan 1 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="nasigoreng.jpg" alt="Nasi Goreng Spesial">
+                        <div class="menu-info">
+                            <h4>Nasi Goreng Spesial <span class="price">Rp 35.000</span></h4>
+                            <p>nasi goreng dengan ayam pilihan dan sayuran segar, dibumbui rempah rahasia, disajikan dengan telur mata sapi dan kerupuk renyah..</p>
+                            <div class="menu-tags">
+                                <span class="tag">Pedas</span>
+                                <span class="tag">Seafood</span>
+                            </div>
+                        </div>
+                    </div>
+                      <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Makanan 2 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="ayambakar.jpg" alt="Ayam Bakar Jumbo">
+                        <div class="menu-info">
+                            <h4>Ayam Bakar Jumbo <span class="price">Rp 45.000</span></h4>
+                            <p>Ayam bakar dengan bumbu rempah pilihan dan sambal mangga. Disajikan dengan lalapan dan sambal terasi.</p>
+                            <div class="menu-tags">
+                                <span class="tag">Best Seller</span>
+                            </div>
+                        </div>
+                    </div>
+                      <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Makanan 3 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="sotoayam.jpg" alt="Soto Ayam Maknyus">
+                        <div class="menu-info">
+                            <h4>Soto Ayam Maknyus <span class="price">Rp 32.000</span></h4>
+                            <p>Soto ayam dengan kuah bening dan suwiran ayam kampung. Disajikan dengan tauge, seledri, dan bawang goreng.</p>
+                            <div class="menu-tags">
+                                <span class="tag">Hangat</span>
+                            </div>
+                        </div>
+                    </div>
+                      <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Makanan 4 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="rendangg.jpg" alt="Rendang Daging">
+                        <div class="menu-info">
+                            <h4>Rendang Daging <span class="price">Rp 48.000</span></h4>
+                            <p>Daging sapi dimasak dengan bumbu rempah khas Minang hingga empuk dan meresap. Disajikan dengan nasi hangat.</p>
+                            <div class="menu-tags">
+                                <span class="tag">Premium</span>
+                            </div>
+                        </div>
+                    </div>
+                     <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Makanan 5 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="gadogado.jpg" alt="Gado-Gado">
+                        <div class="menu-info">
+                            <h4>Gado-Gado <span class="price">Rp 28.000</span></h4>
+                            <p>Campuran sayuran segar dengan bumbu kacang spesial. Disajikan dengan kerupuk dan telur rebus.</p>
+                            <div class="menu-tags">
+                                <span class="tag">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+                      <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Makanan 6 -->
+                <div class="menu-item" data-category="makanan">
+                    <div class="menu-detail">
+                        <img src="satee.jpg" alt="Sate Ayam">
+                        <div class="menu-info">
+                            <h4>Sate Ayam <span class="price">Rp 38.000</span></h4>
+                            <p>Sate ayam dengan bumbu kacang khas. Satu porsi berisi 10 tusuk sate dengan lontong dan bawang goreng.</p>
+                            <div class="menu-tags">
+                                <span class="tag">Best Seller</span>
+                            </div>
+                        </div>
+                    </div>
+                      <ul class="nested-list">
+                        <li>Tingkat Pedas:
+                            <ul>
+                                <li>Tidak Pedas</li>
+                                <li>Sedang</li>
+                                <li>Pedas</li>
+                                <li>Extra Pedas</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minuman -->
+        <section class="menu-category">
+            <h3 class="category-title">Minuman</h3>
+            <div class="menu-items">
+                <!-- Item Minuman 1 -->
+                <div class="menu-item" data-category="minuman">
+                    <div class="menu-detail">
+                        <img src="esteh.jpg" alt="Es Teh Manis">
+                        <div class="menu-info">
+                            <h4>Es Teh Manis <span class="price">Rp 12.000</span></h4>
+                            <p>teh pilihan diseduh segar, dipermanis pas, disajikan dengan es kristal yang jernih.</p>
+                        </div>
+                    </div>
+                    <ul class="nested-list">
+                        <li>Ukuran:
+                            <ul>
+                                <li>Small (Rp 8.000)</li>
+                                <li>Medium (Rp 12.000)</li>
+                                <li>Large (Rp 16.000)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Minuman 2 -->
+                <div class="menu-item" data-category="minuman">
+                    <div class="menu-detail">
+                        <img src="jusmangga.jpg" alt="Jus Mangga Segar">
+                        <div class="menu-info">
+                            <h4>Jus Mangga Segar <span class="price">Rp 20.000</span></h4>
+                            <p>mangga matang pilihan dihaluskan jadi jus segar, manis alami, disajikan dengan es batu kristal.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Nested list untuk pilihan ukuran -->
+                    <ul class="nested-list">
+                        <li>Ukuran:
+                            <ul>
+                                <li>Small (Rp 15.000)</li>
+                                <li>Medium (Rp 20.000)</li>
+                                <li>Large (Rp 25.000)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Minuman 3 -->
+                <div class="menu-item" data-category="minuman">
+                    <div class="menu-detail">
+                        <img src="kopi.jpg" alt="Kopi Hitam">
+                        <div class="menu-info">
+                            <h4>Kopi Hitam <span class="price">Rp 18.000</span></h4>
+                            <p>biji kopi pilihan diseduh sempurna, menghadirkan aroma dan cita rasa khas yang kaya, disajikan hangat atau dingin sesuai selera.</p>
+                        </div>
+                    </div>
+                     <ul class="nested-list">
+                        <li>Ukuran:
+                            <ul>
+                                <li>Small (Rp 12.000)</li>
+                                <li>Medium (Rp 18.000)</li>
+                                <li>Large (Rp 25.000)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Item Minuman 4 -->
+                <div class="menu-item" data-category="minuman">
+                    <div class="menu-detail">
+                        <img src="esjeruk.jpg" alt="Es Jeruk Segar">
+                        <div class="menu-info">
+                            <h4>Es Jeruk Segar <span class="price">Rp 15.000</span></h4>
+                            <p>jeruk manis dan asam pilihan, diperas langsung jadi minuman segar, disajikan dengan es kristal yang menyegarkan.</p>
+                        </div>
+                    </div>
+                     <ul class="nested-list">
+                        <li>Ukuran:
+                            <ul>
+                                <li>Small (Rp 10.000)</li>
+                                <li>Medium (Rp 15.000)</li>
+                                <li>Large (Rp 20.000)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hidangan Penutup -->
+        <section class="menu-category">
+            <h3 class="category-title">Hidangan Penutup</h3>
+            <div class="menu-items">
+                <!-- Item Penutup 1 -->
+                <div class="menu-item" data-category="penutup">
+                    <div class="menu-detail">
+                        <img src="esbuah.jpg" alt="Es Buah Segar">
+                        <div class="menu-info">
+                            <h4>Es Buah Segar <span class="price">Rp 28.000</span></h4>
+                            <p>Campuran buah-buahan segar dengan sirup dan susu. Cocok untuk pencuci mulut.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item Penutup 2 -->
+                <div class="menu-item" data-category="penutup">
+                    <div class="menu-detail">
+                        <img src="pudding.jpg" alt="Pudding Mangga">
+                        <div class="menu-info">
+                            <h4>Pudding Mangga <span class="price">Rp 22.000</span></h4>
+                            <p>Pudding lembut dengan rasa mangga asli. Disajikan dengan saus vanila.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item Penutup 3 -->
+                <div class="menu-item" data-category="penutup">
+                    <div class="menu-detail">
+                        <img src="getuk.jpg" alt="Getuk Lindri">
+                        <div class="menu-info">
+                            <h4>Getuk Lindri <span class="price">Rp 18.000</span></h4>
+                            <p>Makanan tradisional dari singkong dengan parutan kelapa. Tersedia berbagai warna dan rasa.</p>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="menu-item" data-category="penutup">
+                    <div class="menu-detail">
+                        <img src="sushiy.jpg" alt="Getuk Lindri">
+                        <div class="menu-info">
+                            <h4>Sushi <span class="price">Rp 26.000</span></h4>
+                            <p>Makanan tradisional dari singkong dengan parutan kelapa. Tersedia berbagai warna dan rasa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Restoran Nusantara</h3>
+                    <p>Menghadirkan cita rasa autentik Indonesia dengan sentuhan modern sejak 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Raya Contoh No. 123, Jakarta</p>
+                    <p><i class="fas fa-phone"></i> (021) 1234-5678</p>
+                    <p><i class="fas fa-envelope"></i> info@restorannusantara.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Jam Operasional</h4>
+                    <p>Senin - Kamis: 10:00 - 22:00</p>
+                    <p>Jumat - Minggu: 10:00 - 23:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Restoran Nusantara. Dibuat oleh Praktikum Pemrograman Web</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
